@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.heading
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 6px 12px rgba(192,192,192,0.8);
+    margin-bottom: 30px;
+    padding-left: 50px;
+    padding-right: 40px;
+}
+
+.image
+{
+    height: 100px;
+    width: 100px;
+}
+
+.butt
+{
+    border: none;
+    margin-right: 20px;
+    background-color: rgb(255, 255, 255);
+    font-weight: 600;
+}
+
+.search
+{
+    width: 480px;
+    padding: 10px 14px 10px 40px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+
+    background-image: url("https://cdn-icons-png.flaticon.com/512/54/54481.png");
+    background-size: 18px;
+    background-repeat: no-repeat;
+    background-position: 12px center;
+}
+
+.cards
+{
+    background-color:  #fafafa;
+    height: 420px;
+}
+
+.content h1
+{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.content h2
+{
+    margin-top: 5px;
+    font-size: 20px;
+    margin-bottom: 5px;
+    font-weight: 200;
+}
